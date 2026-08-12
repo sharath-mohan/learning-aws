@@ -47,5 +47,17 @@ def update_data():
     pass
 
 
+# TODO: sparse index
+
+# TODO: wokring with indexes
+
+
+# TODO: working with vector indexes
+
+# TODO: Working with transactions
+
+
+# TODO: TTL
+
 if __name__ == "__main__":
     read_data()
